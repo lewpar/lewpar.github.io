@@ -1,5 +1,92 @@
 [
   {
+    "sha": "b97efe1fe85e728a08d77811d194a2542260e001",
+    "node_id": "C_kwDOV_6IptoAKGI5N2VmZTFmZTg1ZTcyOGEwOGQ3NzgxMWQxOTRhMjU0MjI2MGUwMDE",
+    "commit": {
+      "author": {
+        "name": "lewpar",
+        "email": "lewis.o.parmenter@gmail.com",
+        "date": "2026-11-29T07:42:40Z"
+      },
+      "committer": {
+        "name": "lewpar",
+        "email": "lewis.o.parmenter@gmail.com",
+        "date": "2026-11-29T07:42:40Z"
+      },
+      "message": "Give every activity the same layout for its controls\n\nActivities put the round control, the answer, the run controls and Next in\ndifferent places. The activity frame (Activity in ui.jsx) now has fixed\nplaces, and the shared pieces put themselves there:\n\n- RoundPills: \"‹ Program 3 of 15 ›\" with a dot per round, top right of the\n  header, and \"N of 15 solved\" in the footer.\n- Answer (new): the question and how to answer it, in a strip under the\n  header. The strip goes quiet with a tick once the answer is locked in,\n  and Feedback shows under the answer instead of at the bottom.\n- RunBar (new): Run, Step, Run to end, Stop and speed in a bar under the\n  code, shown once they can be used instead of greyed out.\n- NextButton: in the footer; a quiet skip until the round is solved, then\n  the main button. It defaults to \"Next <round> →\" and takes a ref.\n\nEvery activity kind and the Practice and Selection labs' one-offs use them.\nMarked answers no longer fade once the options lock.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+      "tree": {
+        "sha": "5d80cbb5e53f5da19208e2e85e247582c83c30d3",
+        "url": "https://api.github.com/repos/lewpar/microbit-tasks/git/trees/5d80cbb5e53f5da19208e2e85e247582c83c30d3"
+      },
+      "url": "https://api.github.com/repos/lewpar/microbit-tasks/git/commits/b97efe1fe85e728a08d77811d194a2542260e001",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/lewpar/microbit-tasks/commits/b97efe1fe85e728a08d77811d194a2542260e001",
+    "html_url": "https://github.com/lewpar/microbit-tasks/commit/b97efe1fe85e728a08d77811d194a2542260e001",
+    "comments_url": "https://api.github.com/repos/lewpar/microbit-tasks/commits/b97efe1fe85e728a08d77811d194a2542260e001/comments",
+    "author": {
+      "login": "lewpar",
+      "id": 97650662,
+      "node_id": "U_kgDOBdIH5g",
+      "avatar_url": "https://avatars.githubusercontent.com/u/97650662?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/lewpar",
+      "html_url": "https://github.com/lewpar",
+      "followers_url": "https://api.github.com/users/lewpar/followers",
+      "following_url": "https://api.github.com/users/lewpar/following{/other_user}",
+      "gists_url": "https://api.github.com/users/lewpar/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/lewpar/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/lewpar/subscriptions",
+      "organizations_url": "https://api.github.com/users/lewpar/orgs",
+      "repos_url": "https://api.github.com/users/lewpar/repos",
+      "events_url": "https://api.github.com/users/lewpar/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/lewpar/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "lewpar",
+      "id": 97650662,
+      "node_id": "U_kgDOBdIH5g",
+      "avatar_url": "https://avatars.githubusercontent.com/u/97650662?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/lewpar",
+      "html_url": "https://github.com/lewpar",
+      "followers_url": "https://api.github.com/users/lewpar/followers",
+      "following_url": "https://api.github.com/users/lewpar/following{/other_user}",
+      "gists_url": "https://api.github.com/users/lewpar/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/lewpar/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/lewpar/subscriptions",
+      "organizations_url": "https://api.github.com/users/lewpar/orgs",
+      "repos_url": "https://api.github.com/users/lewpar/repos",
+      "events_url": "https://api.github.com/users/lewpar/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/lewpar/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "a4402d6240e9bb8025cfa320e4387559b79532a7",
+        "url": "https://api.github.com/repos/lewpar/microbit-tasks/commits/a4402d6240e9bb8025cfa320e4387559b79532a7",
+        "html_url": "https://github.com/lewpar/microbit-tasks/commit/a4402d6240e9bb8025cfa320e4387559b79532a7"
+      }
+    ],
+    "stats": {
+      "total": 1044,
+      "additions": 634,
+      "deletions": 410
+    }
+  },
+  {
     "sha": "d7b0cb3c77208e16461ea5e0482c8921ed3ac999",
     "node_id": "C_kwDOR93vWNoAKGQ3YjBjYjNjNzcyMDhlMTY0NjFlYTVlMDQ4MmM4OTIxZWQzYWM5OTk",
     "commit": {
