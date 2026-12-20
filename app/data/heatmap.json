@@ -1,40 +1,5 @@
 [
   {
-    "date": "2025-12-14",
-    "contributionCount": 0,
-    "color": "#ebedf0"
-  },
-  {
-    "date": "2025-12-15",
-    "contributionCount": 0,
-    "color": "#ebedf0"
-  },
-  {
-    "date": "2025-12-16",
-    "contributionCount": 0,
-    "color": "#ebedf0"
-  },
-  {
-    "date": "2025-12-17",
-    "contributionCount": 0,
-    "color": "#ebedf0"
-  },
-  {
-    "date": "2025-12-18",
-    "contributionCount": 0,
-    "color": "#ebedf0"
-  },
-  {
-    "date": "2025-12-19",
-    "contributionCount": 0,
-    "color": "#ebedf0"
-  },
-  {
-    "date": "2025-12-20",
-    "contributionCount": 0,
-    "color": "#ebedf0"
-  },
-  {
     "date": "2025-12-21",
     "contributionCount": 0,
     "color": "#ebedf0"
@@ -1851,7 +1816,12 @@
   },
   {
     "date": "2026-12-19",
-    "contributionCount": 0,
-    "color": "#ebedf0"
+    "contributionCount": 3,
+    "color": "#9be9a8"
+  },
+  {
+    "date": "2026-12-20",
+    "contributionCount": 4,
+    "color": "#9be9a8"
   }
 ]
